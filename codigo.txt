@@ -1,0 +1,4 @@
+int a;
+float b;
+a = 5;
+c = 10;
